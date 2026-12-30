@@ -16,9 +16,12 @@ build/
 *.db-wal
 
 # Environment
+.env
+.env.local
 .env.*.local
 
 # IDE
+.vscode/
 .idea/
 *.swp
 *.swo
@@ -39,8 +42,3 @@ coverage/
 # Temporary
 tmp/
 temp/
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
-config.bat
